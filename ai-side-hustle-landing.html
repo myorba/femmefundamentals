@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freedom, Flexibility & Income—All From Home with AI</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #FFFDF8;
+            color: #333333;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background-color: #FDEBED;
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 2px solid #B08D57;
+        }
+
+        .hero-image {
+            max-width: 600px;
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            margin: 30px auto 20px;
+            box-shadow: 0 8px 24px rgba(197, 140, 164, 0.3);
+            display: block;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #333333;
+            margin-bottom: 20px;
+            line-height: 1.3;
+        }
+
+        h2 {
+            font-size: 2rem;
+            color: #C58CA4;
+            margin: 40px 0 20px;
+            text-align: center;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            color: #333333;
+            margin: 30px 0 15px;
+        }
+
+        .tagline {
+            font-size: 1.3rem;
+            color: #B08D57;
+            font-weight: 600;
+            margin-bottom: 25px;
+        }
+
+        .intro-text {
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto 30px;
+            color: #333333;
+        }
+
+        .hero-cta {
+            display: inline-block;
+            background-color: #C58CA4;
+            color: #FFFDF8;
+            padding: 18px 45px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 8px;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+            border: 2px solid #C58CA4;
+        }
+
+        .hero-cta:hover {
+            background-color: #B08D57;
+            border-color: #B08D57;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(197, 140, 164, 0.3);
+        }
+
+        .section {
+            padding: 60px 20px;
+        }
+
+        .benefits-section {
+            background-color: #FFFDF8;
+        }
+
+        .benefits-list {
+            max-width: 900px;
+            margin: 30px auto;
+            list-style: none;
+        }
+
+        .benefits-list li {
+            background-color: #FDEBED;
+            padding: 20px 25px;
+            margin-bottom: 15px;
+            border-left: 4px solid #B08D57;
+            font-size: 1.1rem;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+
+        .benefits-list li:hover {
+            background-color: #C58CA4;
+            color: #FFFDF8;
+            border-left-color: #333333;
+            transform: translateX(10px);
+        }
+
+        .urgency-section {
+            background-color: #FDEBED;
+            padding: 60px 20px;
+        }
+
+        .urgency-box {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #FFFDF8;
+            padding: 40px;
+            border: 2px solid #C58CA4;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(197, 140, 164, 0.2);
+        }
+
+        .urgency-list {
+            list-style: none;
+            margin: 25px 0;
+        }
+
+        .urgency-list li {
+            font-size: 1.15rem;
+            padding: 12px 0;
+            border-bottom: 1px solid #FDEBED;
+        }
+
+        .urgency-list li:last-child {
+            border-bottom: none;
+        }
+
+        .highlight-text {
+            background-color: #FDEBED;
+            padding: 25px;
+            border-left: 5px solid #B08D57;
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin: 30px auto;
+            max-width: 800px;
+            border-radius: 4px;
+        }
+
+        .for-you-section {
+            background-color: #FFFDF8;
+        }
+
+        .checklist {
+            max-width: 800px;
+            margin: 30px auto;
+            list-style: none;
+        }
+
+        .checklist li {
+            padding: 15px 20px 15px 60px;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+            position: relative;
+            background-color: #FDEBED;
+            border-radius: 6px;
+        }
+
+        .checklist li:before {
+            content: "✓";
+            position: absolute;
+            left: 20px;
+            font-size: 1.5rem;
+            color: #B08D57;
+            font-weight: bold;
+        }
+
+        .value-prop {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #FDEBED 0%, #CBAACB 100%);
+        }
+
+        .value-prop h2 {
+            color: #333333;
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+        }
+
+        .value-prop p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 20px;
+        }
+
+        .final-cta-section {
+            background-color: #333333;
+            color: #FFFDF8;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .final-cta-section h2 {
+            color: #FDEBED;
+            font-size: 2.3rem;
+            margin-bottom: 30px;
+        }
+
+        .final-cta-section .cta-button {
+            background-color: #B08D57;
+            color: #FFFDF8;
+            padding: 22px 55px;
+            font-size: 1.4rem;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 10px;
+            display: inline-block;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+            border: 3px solid #B08D57;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .final-cta-section .cta-button:hover {
+            background-color: #C58CA4;
+            border-color: #C58CA4;
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(176, 141, 87, 0.4);
+        }
+
+        .cta-subtext {
+            font-size: 1rem;
+            color: #FDEBED;
+            margin-top: 20px;
+            font-style: italic;
+        }
+
+        footer {
+            background-color: #FFFDF8;
+            padding: 30px 20px;
+            text-align: center;
+            color: #333333;
+            border-top: 2px solid #B08D57;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            .tagline {
+                font-size: 1.1rem;
+            }
+
+            .intro-text {
+                font-size: 1rem;
+            }
+
+            .hero-cta,
+            .final-cta-section .cta-button {
+                padding: 15px 30px;
+                font-size: 1.1rem;
+            }
+
+            .urgency-box {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Freedom, Flexibility & Income—All From Home with AI</h1>
+            <p class="tagline">Create your first side hustle with AI tools like ChatGPT—no tech degree, no hustle culture.</p>
+            <img src="images/womanatcafe.png" alt="Woman working on laptop at cafe" class="hero-image">
+            <p class="intro-text">
+                You've done the research. You've seen the TikToks. But something's still missing: clear steps, a real plan, and someone who <em>gets</em> what it's like to build while raising a family.
+            </p>
+            <p class="intro-text" style="font-weight: 600; font-size: 1.2rem;">
+                This isn't just a course. It's a gateway to financial independence—your way.
+            </p>
+            <a href="#cta" class="hero-cta">Start Your Journey Today</a>
+        </div>
+    </header>
+
+    <section class="section benefits-section">
+        <div class="container">
+            <h2>Learn How To:</h2>
+            <ul class="benefits-list">
+                <li>Use Large Language Models (like ChatGPT) to build digital content, create social media posts, and support online brands</li>
+                <li>Design efficient workflows so you can earn income <strong>without chaining yourself to your screen</strong></li>
+                <li>Work from anywhere, on <strong>your schedule</strong>, with no boss or time clock</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section urgency-section">
+        <div class="container">
+            <h2>What Happens If You Wait?</h2>
+            <div class="urgency-box">
+                <p style="font-size: 1.15rem; margin-bottom: 20px;">Let's get real.</p>
+                <p style="font-size: 1.1rem; margin-bottom: 25px;">If you don't say yes to this now—</p>
+                <ul class="urgency-list">
+                    <li>📉 You'll still be Googling "how to start a side hustle" 6 months from now.</li>
+                    <li>💸 That $100–$500/mo side income? Still just a dream.</li>
+                    <li>🌀 The overwhelm, the hesitation, the guilt from putting yourself last? Still there.</li>
+                </ul>
+                <p style="font-size: 1.15rem; margin-top: 25px;">
+                    In 12 months, AI will be <em>even more advanced</em>—and the people getting in now? They'll be the ones building businesses <strong>others pay to learn from</strong>.
+                </p>
+                <div class="highlight-text" style="margin-top: 30px;">
+                    The question is: will you be catching up… or cashing in?
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section for-you-section">
+        <div class="container">
+            <h2>This Is for You If:</h2>
+            <ul class="checklist">
+                <li>You're a resourceful, creative mom who's done with the debt and ready for dignity</li>
+                <li>You've dabbled in Pinterest, followed the AI hacks, but still feel stuck</li>
+                <li>You crave a side hustle that aligns with how your <em>mind and life</em> actually work</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="value-prop">
+        <div class="container">
+            <h2>You're Not Just Learning AI.</h2>
+            <h3 style="color: #333333; font-size: 1.8rem; margin-bottom: 25px;">You're learning how to make it make money for you.</h3>
+            <p style="font-size: 1.15rem;">
+                Because tools alone don't pay bills—<strong>strategy and sales do</strong>.<br>
+                That's what I teach you inside this program.
+            </p>
+            <p style="font-size: 1.2rem; font-weight: 600; margin-top: 20px;">
+                No fluff. Just one clear path forward.
+            </p>
+        </div>
+    </section>
+
+    <section class="final-cta-section" id="cta">
+        <div class="container">
+            <h2>Ready to Take Control?</h2>
+            <a href="#" class="cta-button">Start Now</a>
+            <p class="cta-subtext">Make your first move in under 60 minutes. No tech overwhelm. No pressure. Just progress.</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 AI Side Hustle Freedom. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
